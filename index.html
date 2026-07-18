@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Material Desing</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div class="lc-background">
+        <img src="images/v1_4.png" class="bg-img-1" alt="fondo" />
+        <img src="images/v1_4.png" class="bg-img-2" alt="decoracion" />
+      </div>
+
+      <div class="login-card">
+        <form id="loginForm" class="lc-right">
+          <img src="images/v1_8.png" class="lc-logo-top" alt="logo" />
+          <h1 class="lc-title">Inicio de sesión</h1>
+          <p class="lc-sub">Bienvenido de nuevo, ingresa tus datos</p>
+
+          <div id="error-msg">Usuario o contraseña incorrectos.</div>
+
+          <div class="lc-field">
+            <label>Nombre de usuario</label>
+            <div class="lc-input-wrap">
+              <i class="fa-regular fa-user pre"></i>
+              <input
+                type="text"
+                id="username"
+                placeholder="tu usuario"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="lc-field">
+            <label>Contraseña</label>
+            <div class="lc-input-wrap">
+              <i class="fa-solid fa-lock pre"></i>
+              <input type="password" id="pwd" placeholder="••••••••" required />
+              <button class="lc-show" onclick="togglePwd()" type="button">
+                <i class="fa-regular fa-eye" id="eye-icon"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="lc-row">
+            <a href="#">¿Olvidaste tu contraseña?</a>
+          </div>
+
+          <button class="lc-btn" type="submit">
+            <i class="fa-solid fa-arrow-right-to-bracket"></i> Acceder
+          </button>
+
+          <p class="lc-footer">¿No tienes cuenta? <a href="#">Regístrate</a></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

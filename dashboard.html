@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-container">
+    
+    <div id="dashboardGrid" class="dashboard-grid show-1">
+        <div class="dashboard-card">
+            <h4 class="card-title">Tablero 1</h4>
+            <img src="images/v1_10.png" class="dashboard-img" alt="Recuadro 1">
+        </div>
+        <div class="dashboard-card">
+            <h4 class="card-title">Tablero 2</h4>
+            <img src="images/v1_12.png" class="dashboard-img" alt="Recuadro 2">
+        </div>
+        <div class="dashboard-card">
+            <h4 class="card-title">Tablero 3</h4>
+            <img src="images/v1_14.jpg" class="dashboard-img" alt="Recuadro 3">
+        </div>
+        <div class="dashboard-card">
+            <h4 class="card-title">Tablero 4</h4>
+            <img src="images/v1_16.png" class="dashboard-img" alt="Recuadro 4">
+        </div>
+    </div>
+
+    <button id="panelToggleBtn" class="panel-toggle-btn">
+        <i class="fa-solid fa-bars" id="panel-icon"></i>
+    </button>
+
+    <div id="right-panel" class="side-panel">
+        <div class="panel-header">
+            <h3>Panel de Control</h3>
+            <button id="panelCloseBtn" class="panel-close">&times;</button>
+        </div>
+        
+        <div class="panel-content">
+            <p class="panel-section-title">Personalización</p>
+            
+            <div class="panel-group">
+                <label class="panel-label"><i class="fa-solid fa-palette"></i> Color de Fondo</label>
+                <div class="panel-row-inline">
+                    <select id="selectFondo" class="panel-select">
+                        <option value="#000000">Negro Oscuro</option>
+                        <option value="#121824">Azul Medianoche</option>
+                        <option value="#1a111e">Morado Profundo</option>
+                        <option value="#ffffff">Blanco Puro</option>
+                    </select>
+                    <button id="btnAplicarFondo" class="panel-btn-apply" type="button">Aceptar</button>
+                </div>
+            </div>
+
+            <div class="panel-group">
+                <label class="panel-label"><i class="fa-solid fa-pen-to-square"></i> Editar Recuadro</label>
+                <p style="color: #aaa; font-size: 11px; margin-bottom: 8px;">
+                    Toca un recuadro en la pantalla para cambiar su contenido: (Imagen y/o texto).
+                </p>
+                
+                <div style="margin-bottom: 10px;">
+                    <label style="color: #888; font-size: 11px; display:block; margin-bottom:4px;">Título del Tablero:</label>
+                    <input type="text" id="inputTitulo" class="panel-select" style="width: 100%; cursor: text;" placeholder="Escribe un título...">
+                </div>
+
+                <div style="margin-bottom: 10px;">
+                    <label style="color: #888; font-size: 11px; display:block; margin-bottom:4px;">Imagen de Fondo:</label>
+                    <select id="selectImagen" class="panel-select" style="width: 100%;">
+                        <option value="images/v1_10.png">Mosaicos Categorías</option>
+                        <option value="images/v1_12.png">Fresco Minimalista</option>
+                        <option value="images/v1_14.jpg">Arte & Fotografía</option>
+                        <option value="images/v1_16.png">Lifestyle & Pets</option>
+                    </select>
+                </div>
+                
+                <button id="btnAplicarImagen" class="panel-btn-apply" type="button" style="width: 100%;">Guardar Cambios</button>
+            </div>
+
+            <div class="panel-group">
+                <label class="panel-label"><i class="fa-solid fa-table-cells-large"></i> Vista de Tableros</label>
+                <div class="panel-row-inline">
+                    <select id="selectCantidadImagenes" class="panel-select">
+                        <option value="1">Ver 1 Imagen</option>
+                        <option value="2">Ver 2 Imágenes</option>
+                        <option value="3">Ver 3 Imágenes</option>
+                        <option value="4">Ver las 4 Imágenes</option>
+                    </select>
+                    <button id="btnAplicarCantidad" class="panel-btn-apply" type="button">Aplicar</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
